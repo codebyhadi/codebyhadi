@@ -1,13 +1,13 @@
 <h1>Hi 👋, I'm Mohammad Abdelhadi</h1>
 
-<h3>Senior Backend Developer | AI Automation Developer | 20+ Years Experience</h3>
+<h3>Senior Backend Developer and AI Automation Developer | 20+ Years Experience</h3>
 <p><strong>E-Learning & LMS Specialist | IT Instructor | PHP • Python • Perl • Rust</strong></p>
 
 <hr>
 
 <h3>🚀 About Me</h3>
 
-<p>Senior Backend / AI Automation Developer with <strong>20+ years</strong> of experience building web applications, enterprise systems, and scalable backend solutions.</p>
+<p>Senior Backend Developer and AI Automation Developer with <strong>20+ years</strong> of experience building web applications, enterprise systems, and scalable backend solutions.</p>
 
 <ul>
   <li><strong>7+ years</strong> in e-learning development & Learning Management System (LMS) administration</li>
