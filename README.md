@@ -1,60 +1,113 @@
-<h1 align="center">Hi 👋, I'm Mohammad ABD ELHADI</h1>
-<h3 align="center">Senior Backend & Blockchain Developer | 19+ Years Experience | Solidity • Rust (Solana) • DeFi • Smart Contract</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/hadijo/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:codebyhadi@outlook.com" target="blank"><img src="https://img.shields.io/badge/Email-codebyhadi@outlook.com-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Location-Abu%20Dhabi%2C%20UAE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Location" />
-</p>
-<p>
-  Building scalable backend systems(since 2007) and secure decentralized applications(since 2021). Currently focused on production-grade blockchain solutions, smart contract audits, DeFi protocols, and high-performance architectures on Ethereum & Solana.
-</p>
+<h1>Hi 👋, I'm Mohammad Abdelhadi</h1>
 
-### 🚀 About Me<br/>
-- 🔭 Currently working at **BlockZero** — designing scalable blockchain architectures, automating smart contracts (30%+ transaction efficiency gains), and integrating dApps with enterprise systems.<br/><br/>
-- 🌱 Expertise in **Solidity**, **Rust (Solana)**, **Hardhat**, **Foundry**, **DeFi protocols**, **cross-chain solutions**, and **blockchain security**.<br/><br/>
-- 💼 19+ years delivering backend & web solutions across finance, HR, education, and gaming (PHP, Node.js, MySQL/MongoDB/Redis, Docker, microservices).<br/><br/>
-- 📈 Proven impact: 25–50% improvements in user engagement, performance, and satisfaction in past roles.<br/><br/>
-- ⚡ Fun fact: From optimizing Facebook games (30% faster load times) to securing DeFi protocols.<br/><br/><br/>
+<h3>Senior Backend / AI Automation Developer | 20+ Years Experience</h3>
+<p><strong>PHP • Python • Perl • AI Workflows • LMS & E-Learning</strong></p>
 
-### 🛠️ Tech Stack
-<p align="center">
-  <!-- Blockchain -->
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Solana-00FFA3?style=for-the-badge&logo=solana&logoColor=black" alt="Solana" />
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum" />
-  <img src="https://img.shields.io/badge/DeFi-4A90E2?style=for-the-badge&logoColor=white" alt="DeFi" />
- 
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Hardhat-000000?style=for-the-badge&logoColor=white" alt="Hardhat" />
-  <img src="https://img.shields.io/badge/Foundry-FF6B6B?style=for-the-badge&logoColor=white" alt="Foundry" />
-  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3.js" />
-  <img src="https://img.shields.io/badge/Ethers.js-000000?style=for-the-badge&logoColor=white" alt="Ethers" />
- 
-  <!-- Backend -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/Perl-39457E?style=for-the-badge&logo=perl&logoColor=white" alt="Perl" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
- 
-  <!-- Databases & More -->
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-<br/><br/>
+<hr>
 
-### 🔗 Let's Connect
-- **LinkedIn**: [linkedin.com/in/hadijo](https://www.linkedin.com/in/hadijo/)
-- **Email**: codebyhadi@outlook.com
-- **Location**: Abu Dhabi, UAE
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Profile Views" />
-</p>
+<h3>🚀 About Me</h3>
 
-Thanks for visiting! Check out my repositories below — especially my blockchain & DeFi projects showcasing secure, tested smart contracts and scalable backends. 🚀
+<p>Senior Backend / AI Automation Developer with <strong>20+ years</strong> of experience building web applications, enterprise systems, and scalable backend solutions.</p>
 
-<br/><br/>
+<ul>
+  <li><strong>7+ years</strong> in e-learning development & Learning Management System (LMS) administration</li>
+  <li><strong>3+ years</strong> focused on AI Automation & LLM integrations</li>
+</ul>
+
+<p>I specialize in system integration, distributed systems, API design, microservices, and building production-grade AI / workflow automation solutions.</p>
+
+<p>Currently working at <strong>BlockZero</strong>, where I design and implement AI-powered automation workflows that connect LLMs, APIs, databases, and business systems.</p>
+
+<hr>
+
+<h3>💼 Work Experience Highlights</h3>
+
+<p><strong>Senior Backend / AI Automation Developer</strong> — BlockZero<br>
+<em>Jan 2021 – Present</em></p>
+<ul>
+  <li>Architected backend applications, monitoring services & Flask dashboards (Python, PHP, Perl)</li>
+  <li>Designed end-to-end AI automation workflows connecting LLMs, APIs, databases & business systems</li>
+  <li>Built resilient solutions with Python + low-code platforms (n8n, Make, Zapier), REST APIs & webhooks</li>
+  <li>Advanced prompt engineering, structured data retrieval, function calling & RAG methodologies</li>
+  <li>Production observability, logging, security & continuous improvement</li>
+</ul>
+
+<p><strong>Senior Application Developer</strong> — Institute of Applied Technology<br>
+<em>Jun 2011 – Sep 2018 | Abu Dhabi, UAE</em></p>
+<ul>
+  <li>Customized & extended Moodle LMS (plugins + custom modules)</li>
+  <li>Built a full custom HRMS (department management, leave workflows, recruitment, approvals)</li>
+  <li>Designed complex database schemas & SQL-heavy applications</li>
+  <li>Developed dynamic UIs with JavaScript, jQuery, HTML, CSS, Bootstrap</li>
+</ul>
+
+<p><strong>PHP Technical Instructor</strong> (Part-time) — Computech Training Center<br>
+<em>Jun 2009 – May 2011</em></p>
+
+<p><strong>Senior Web Developer</strong> — Aranim Media Factory<br>
+<em>May 2010 – Apr 2011</em></p>
+
+<hr>
+
+<h3>🛠️ Tech Stack</h3>
+
+<p><strong>Languages</strong><br>
+<code>Python</code> <code>PHP</code> <code>Perl</code> <code>Rust</code> <code>JavaScript</code></p>
+
+<p><strong>Backend & APIs</strong><br>
+<code>Flask</code> <code>Django</code> <code>FastAPI</code> <code>REST APIs</code> <code>GraphQL</code> <code>Microservices</code> <code>RabbitMQ</code><br>
+<code>OAuth 2.0</code> <code>JWT</code> <code>Webhooks</code></p>
+
+<p><strong>Databases</strong><br>
+<code>MySQL</code> <code>PostgreSQL</code> <code>SQLite</code> <code>Redis</code> <code>NoSQL</code><br>
+<code>Vector DBs</code> → <code>Qdrant</code> <code>Chroma</code> <code>Pinecone</code></p>
+
+<p><strong>AI & Automation</strong><br>
+<code>AI Agents</code> <code>Prompt Engineering</code> <code>RAG</code> <code>Human-in-the-Loop</code><br>
+<code>n8n</code> <code>Make.com</code> <code>Zapier</code><br>
+<code>OpenAI API</code> <code>Anthropic API</code></p>
+
+<p><strong>Integrations</strong><br>
+<code>WhatsApp Business API</code> <code>Slack API</code> <code>Telegram API</code> <code>Google Calendar API</code></p>
+
+<p><strong>E-Learning</strong><br>
+<code>Moodle Administration</code> <code>Moodle Development</code> <code>LMS Customization</code></p>
+
+<p><strong>Other</strong><br>
+<code>Git</code> <code>GitHub</code> <code>GitLab</code> <code>Agile / XP</code> <code>Security Best Practices</code> <code>Performance Optimization</code></p>
+
+<hr>
+
+<h3>📂 Featured Projects</h3>
+
+<p><strong>PLATO LMS</strong><br>
+Custom web application for organizing, delivering and tracking educational content.<br>
+Supports course creation, assessments, learner progress monitoring and analytics.</p>
+
+<p><strong>Future Trading Bots</strong><br>
+High-frequency trading bots integrating Binance, Gate.io, Bitget & MEXC APIs.<br>
+Uses RSI + EMA indicators with configurable leverage and isolated/cross modes.</p>
+
+<hr>
+
+<h3>📜 Education & Certifications</h3>
+
+<ul>
+  <li><strong>Graduate Studies, Software Engineering</strong> — Heriot-Watt University (2018–2020)</li>
+  <li><strong>Bachelor, Computer Information Systems</strong> — Al Ahliyya Amman University (1998–2002)</li>
+  <li><strong>Zend Certified Engineer</strong></li>
+</ul>
+
+<hr>
+
+<h3>🌐 Connect with me</h3>
+
+<ul>
+  <li><strong>Email</strong>: <a href="mailto:codebyhadi@outlook.com">codebyhadi@outlook.com</a></li>
+  <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/hadijo/">linkedin.com/in/hadijo</a></li>
+  <li><strong>Location</strong>: Abu Dhabi, UAE</li>
+</ul>
+
+<hr>
+
+<p>Thanks for visiting! Feel free to explore my repositories or reach out if you'd like to collaborate on backend systems or AI automation projects.</p>
