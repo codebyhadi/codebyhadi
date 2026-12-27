@@ -51,30 +51,52 @@
 
 <h3>🛠️ Tech Stack</h3>
 
-<p><strong>Languages</strong><br>
-<code>Python</code> <code>PHP</code> <code>Perl</code> <code>Rust</code> <code>JavaScript</code></p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Perl-39457E?style=for-the-badge&logo=perl&logoColor=white" alt="Perl" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-<p><strong>Backend & APIs</strong><br>
-<code>Flask</code> <code>Django</code> <code>FastAPI</code> <code>REST APIs</code> <code>GraphQL</code> <code>Microservices</code> <code>RabbitMQ</code><br>
-<code>OAuth 2.0</code> <code>JWT</code> <code>Webhooks</code></p>
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=rest&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Microservices" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+</p>
 
-<p><strong>Databases</strong><br>
-<code>MySQL</code> <code>PostgreSQL</code> <code>SQLite</code> <code>Redis</code> <code>NoSQL</code><br>
-<code>Vector DBs</code> → <code>Qdrant</code> <code>Chroma</code> <code>Pinecone</code></p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Chroma-FF6B6B?style=for-the-badge&logo=chroma&logoColor=white" alt="Chroma" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" />
+</p>
 
-<p><strong>AI & Automation</strong><br>
-<code>AI Agents</code> <code>Prompt Engineering</code> <code>RAG</code> <code>Human-in-the-Loop</code><br>
-<code>n8n</code> <code>Make.com</code> <code>Zapier</code><br>
-<code>OpenAI API</code> <code>Anthropic API</code></p>
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make.com" />
+  <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-FF6F00?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
+</p>
 
-<p><strong>Integrations</strong><br>
-<code>WhatsApp Business API</code> <code>Slack API</code> <code>Telegram API</code> <code>Google Calendar API</code></p>
-
-<p><strong>E-Learning</strong><br>
-<code>Moodle Administration</code> <code>Moodle Development</code> <code>LMS Customization</code></p>
-
-<p><strong>Other</strong><br>
-<code>Git</code> <code>GitHub</code> <code>GitLab</code> <code>Agile / XP</code> <code>Security Best Practices</code> <code>Performance Optimization</code></p>
+<p>
+  <img src="https://img.shields.io/badge/Moodle-F98012?style=for-the-badge&logo=moodle&logoColor=white" alt="Moodle" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=oauth&logoColor=white" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+</p>
 
 <hr>
 
