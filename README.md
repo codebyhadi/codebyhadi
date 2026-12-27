@@ -90,34 +90,11 @@
 
 <p>
   <img src="https://img.shields.io/badge/Moodle-F98012?style=for-the-badge&logo=moodle&logoColor=white" alt="Moodle" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=oauth&logoColor=white" alt="OAuth" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
 </p>
-
-<hr>
-
-<h3>📂 Featured Projects</h3>
-
-<p><strong>PLATO LMS</strong><br>
-Custom web application for organizing, delivering and tracking educational content.<br>
-Supports course creation, assessments, learner progress monitoring and analytics.</p>
-
-<p><strong>Future Trading Bots</strong><br>
-High-frequency trading bots integrating Binance, Gate.io, Bitget & MEXC APIs.<br>
-Uses RSI + EMA indicators with configurable leverage and isolated/cross modes.</p>
-
-<hr>
-
-<h3>📜 Education & Certifications</h3>
-
-<ul>
-  <li><strong>Graduate Studies, Software Engineering</strong> — Heriot-Watt University (2018–2020)</li>
-  <li><strong>Bachelor, Computer Information Systems</strong> — Al Ahliyya Amman University (1998–2002)</li>
-  <li><strong>Zend Certified Engineer</strong></li>
-</ul>
 
 <hr>
 
