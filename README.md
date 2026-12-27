@@ -1,7 +1,7 @@
 <h1>Hi 👋, I'm Mohammad Abdelhadi</h1>
 
-<h3>Senior Backend / AI Automation Developer | 20+ Years Experience</h3>
-<p><strong>PHP • Python • Perl • AI Workflows • LMS & E-Learning</strong></p>
+<h3>Senior Backend Developer | AI Automation Developer | 20+ Years Experience</h3>
+<p><strong>E-Learning & LMS Specialist | IT Instructor | PHP • Python • Perl • Rust</strong></p>
 
 <hr>
 
