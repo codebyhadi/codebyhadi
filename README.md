@@ -101,6 +101,10 @@
 <h3>🌐 Connect with me</h3>
 
 <ul>
+
+  <p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Profile Views" />
+</p>
   <li><strong>Email</strong>: <a href="mailto:codebyhadi@outlook.com">codebyhadi@outlook.com</a></li>
   <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/hadijo/">linkedin.com/in/hadijo</a></li>
   <li><strong>Location</strong>: Abu Dhabi, UAE</li>
