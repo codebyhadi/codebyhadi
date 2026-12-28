@@ -102,9 +102,6 @@
 
 <ul>
 
-  <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Profile Views" />
-</p>
   <li><strong>Email</strong>: <a href="mailto:codebyhadi@outlook.com">codebyhadi@outlook.com</a></li>
   <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/hadijo/">linkedin.com/in/hadijo</a></li>
   <li><strong>Location</strong>: Abu Dhabi, UAE</li>
@@ -113,3 +110,7 @@
 <hr>
 
 <p>Thanks for visiting! Feel free to explore my repositories or reach out if you'd like to collaborate on backend systems or AI automation projects.</p>
+
+  <p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Profile Views" />
+</p>
